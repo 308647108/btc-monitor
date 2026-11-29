@@ -2,7 +2,7 @@
  "version": 2,
  "date": "2026-11-29",
  "day": {
-  "opens": 2,
+  "opens": 4,
   "pnl": -8.76
  },
  "positions": [
@@ -13,7 +13,7 @@
    "side": "做多",
    "sgn": 1,
    "entry": 58978.1,
-   "stop": 58129.7219,
+   "stop": 58978.1,
    "tp": 61384.2,
    "risk_px": 848.3781000000017,
    "risk_u": 8.0,
@@ -29,11 +29,73 @@
    ],
    "opened_ts": 1795956932447,
    "signal_ts": 1795952700000,
-   "last_bar_ts": 1795953600000,
+   "last_bar_ts": 1795960800000,
+   "bars_held": 8,
+   "be": true,
+   "flow_ok": true,
+   "flow_veto": "逆向挂单墙：近 0.1% 单档占该侧 38%"
+  },
+  {
+   "id": "ETH-1795959000000-3",
+   "name": "ETH",
+   "inst": "ETH-USDT-SWAP",
+   "side": "做多",
+   "sgn": 1,
+   "entry": 1655.21,
+   "stop": 1599.64479,
+   "tp": 1844.99,
+   "risk_px": 55.56520999999998,
+   "risk_u": 8.0,
+   "lots": 1.39,
+   "ct": 0.1,
+   "tp_src": "1H 结构位",
+   "track": 1,
+   "tier": "👑 A+级",
+   "hits": [
+    "PA",
+    "VOL",
+    "ATR",
+    "VGAP"
+   ],
+   "opened_ts": 1795960937633,
+   "signal_ts": 1795959000000,
+   "last_bar_ts": 1795959900000,
    "bars_held": 0,
    "be": false,
    "flow_ok": true,
-   "flow_veto": "逆向挂单墙：近 0.1% 单档占该侧 38%"
+   "flow_veto": "价涨 + CVD 净卖（空头回补的假涨）"
+  },
+  {
+   "id": "SOL-1795959000000-4",
+   "name": "SOL",
+   "inst": "SOL-USDT-SWAP",
+   "side": "做多",
+   "sgn": 1,
+   "entry": 71.69,
+   "stop": 68.99830999999999,
+   "tp": 78.46,
+   "risk_px": 2.6916900000000084,
+   "risk_u": 8.0,
+   "lots": 2.89,
+   "ct": 1.0,
+   "tp_src": "1H 结构位",
+   "track": 1,
+   "tier": "👑 A+级",
+   "hits": [
+    "PA",
+    "FLOW",
+    "H4",
+    "VOL",
+    "ATR",
+    "VGAP"
+   ],
+   "opened_ts": 1795960937633,
+   "signal_ts": 1795959000000,
+   "last_bar_ts": 1795959900000,
+   "bars_held": 0,
+   "be": false,
+   "flow_ok": true,
+   "flow_veto": null
   }
  ],
  "history": [
@@ -1120,11 +1182,13 @@
   "SOL-USDT-SWAP|1795792500000": 1795795040800,
   "BTC-USDT-SWAP|1795881600000": 1795884360537,
   "SOL-USDT-SWAP|1795941000000": 1795942174631,
-  "BTC-USDT-SWAP|1795952700000": 1795956932447
+  "BTC-USDT-SWAP|1795952700000": 1795956932447,
+  "ETH-USDT-SWAP|1795959000000": 1795960937633,
+  "SOL-USDT-SWAP|1795959000000": 1795960937633
  },
  "last_open": {
   "BTC-USDT-SWAP": 1795956932447,
-  "SOL-USDT-SWAP": 1795785008091,
-  "ETH-USDT-SWAP": 1795428628242
+  "SOL-USDT-SWAP": 1795960937633,
+  "ETH-USDT-SWAP": 1795960937633
  }
 }
