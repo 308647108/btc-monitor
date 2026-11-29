@@ -1,9 +1,9 @@
 {
  "version": 2,
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "day": {
-  "opens": 4,
-  "pnl": -8.76
+  "opens": 0,
+  "pnl": 0.0
  },
  "positions": [
   {
@@ -29,8 +29,8 @@
    ],
    "opened_ts": 1795956932447,
    "signal_ts": 1795952700000,
-   "last_bar_ts": 1795965300000,
-   "bars_held": 13,
+   "last_bar_ts": 1795968900000,
+   "bars_held": 17,
    "be": true,
    "flow_ok": true,
    "flow_veto": "逆向挂单墙：近 0.1% 单档占该侧 38%"
@@ -59,8 +59,8 @@
    ],
    "opened_ts": 1795960937633,
    "signal_ts": 1795959000000,
-   "last_bar_ts": 1795965300000,
-   "bars_held": 6,
+   "last_bar_ts": 1795968900000,
+   "bars_held": 10,
    "be": false,
    "flow_ok": true,
    "flow_veto": "价涨 + CVD 净卖（空头回补的假涨）"
@@ -91,8 +91,8 @@
    ],
    "opened_ts": 1795960937633,
    "signal_ts": 1795959000000,
-   "last_bar_ts": 1795965300000,
-   "bars_held": 6,
+   "last_bar_ts": 1795968900000,
+   "bars_held": 10,
    "be": false,
    "flow_ok": true,
    "flow_veto": null
