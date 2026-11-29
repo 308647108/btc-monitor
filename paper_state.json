@@ -3,40 +3,9 @@
  "date": "2026-11-29",
  "day": {
   "opens": 1,
-  "pnl": 0.0
+  "pnl": -8.76
  },
- "positions": [
-  {
-   "id": "BTC-1795881600000-1",
-   "name": "BTC",
-   "inst": "BTC-USDT-SWAP",
-   "side": "做多",
-   "sgn": 1,
-   "entry": 59464.3,
-   "stop": 58844.3357,
-   "tp": 61040.0,
-   "risk_px": 619.9642999999996,
-   "risk_u": 8.0,
-   "lots": 1.17,
-   "ct": 0.01,
-   "tp_src": "1H 结构位",
-   "track": 1,
-   "tier": "👑 A+级",
-   "hits": [
-    "PA",
-    "VOL",
-    "ATR",
-    "VGAP"
-   ],
-   "opened_ts": 1795884360537,
-   "signal_ts": 1795881600000,
-   "last_bar_ts": 1795938300000,
-   "bars_held": 62,
-   "be": false,
-   "flow_ok": true,
-   "flow_veto": "逆向挂单墙：近 0.1% 单档占该侧 50%"
-  }
- ],
+ "positions": [],
  "history": [
   {
    "id": "BTC-1793768400000-1",
@@ -989,6 +958,42 @@
    "u": 20.55,
    "exit_ts": 1795792500000,
    "closed_ts": 1795795040800
+  },
+  {
+   "id": "BTC-1795881600000-1",
+   "name": "BTC",
+   "inst": "BTC-USDT-SWAP",
+   "side": "做多",
+   "sgn": 1,
+   "entry": 59464.3,
+   "stop": 58844.3357,
+   "tp": 61040.0,
+   "risk_px": 619.9642999999996,
+   "risk_u": 8.0,
+   "lots": 1.17,
+   "ct": 0.01,
+   "tp_src": "1H 结构位",
+   "track": 1,
+   "tier": "👑 A+级",
+   "hits": [
+    "PA",
+    "VOL",
+    "ATR",
+    "VGAP"
+   ],
+   "opened_ts": 1795884360537,
+   "signal_ts": 1795881600000,
+   "last_bar_ts": 1795940100000,
+   "bars_held": 64,
+   "be": false,
+   "flow_ok": true,
+   "flow_veto": "逆向挂单墙：近 0.1% 单档占该侧 50%",
+   "exit": 58844.3357,
+   "why": "止损",
+   "r": -1.0954,
+   "u": -8.76,
+   "exit_ts": 1795941000000,
+   "closed_ts": 1795942174631
   }
  ],
  "seen": {
@@ -1083,7 +1088,8 @@
   "BTC-USDT-SWAP|1795773600000": 1795775413880,
   "SOL-USDT-SWAP|1795782600000": 1795785008091,
   "SOL-USDT-SWAP|1795792500000": 1795795040800,
-  "BTC-USDT-SWAP|1795881600000": 1795884360537
+  "BTC-USDT-SWAP|1795881600000": 1795884360537,
+  "SOL-USDT-SWAP|1795941000000": 1795942174631
  },
  "last_open": {
   "BTC-USDT-SWAP": 1795884360537,
