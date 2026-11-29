@@ -2,10 +2,40 @@
  "version": 2,
  "date": "2026-11-29",
  "day": {
-  "opens": 1,
+  "opens": 2,
   "pnl": -8.76
  },
- "positions": [],
+ "positions": [
+  {
+   "id": "BTC-1795952700000-2",
+   "name": "BTC",
+   "inst": "BTC-USDT-SWAP",
+   "side": "做多",
+   "sgn": 1,
+   "entry": 58978.1,
+   "stop": 58129.7219,
+   "tp": 61384.2,
+   "risk_px": 848.3781000000017,
+   "risk_u": 8.0,
+   "lots": 0.88,
+   "ct": 0.01,
+   "tp_src": "1H 结构位",
+   "track": 1,
+   "tier": "👑 A+级",
+   "hits": [
+    "PA",
+    "VOL",
+    "ATR"
+   ],
+   "opened_ts": 1795956932447,
+   "signal_ts": 1795952700000,
+   "last_bar_ts": 1795953600000,
+   "bars_held": 0,
+   "be": false,
+   "flow_ok": true,
+   "flow_veto": "逆向挂单墙：近 0.1% 单档占该侧 38%"
+  }
+ ],
  "history": [
   {
    "id": "BTC-1793768400000-1",
@@ -1089,10 +1119,11 @@
   "SOL-USDT-SWAP|1795782600000": 1795785008091,
   "SOL-USDT-SWAP|1795792500000": 1795795040800,
   "BTC-USDT-SWAP|1795881600000": 1795884360537,
-  "SOL-USDT-SWAP|1795941000000": 1795942174631
+  "SOL-USDT-SWAP|1795941000000": 1795942174631,
+  "BTC-USDT-SWAP|1795952700000": 1795956932447
  },
  "last_open": {
-  "BTC-USDT-SWAP": 1795884360537,
+  "BTC-USDT-SWAP": 1795956932447,
   "SOL-USDT-SWAP": 1795785008091,
   "ETH-USDT-SWAP": 1795428628242
  }
