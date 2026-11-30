@@ -30,8 +30,8 @@
    ],
    "opened_ts": 1795960937633,
    "signal_ts": 1795959000000,
-   "last_bar_ts": 1796030100000,
-   "bars_held": 78,
+   "last_bar_ts": 1796035500000,
+   "bars_held": 84,
    "be": false,
    "flow_ok": true,
    "flow_veto": "价涨 + CVD 净卖（空头回补的假涨）"
@@ -62,8 +62,8 @@
    ],
    "opened_ts": 1795960937633,
    "signal_ts": 1795959000000,
-   "last_bar_ts": 1796030100000,
-   "bars_held": 78,
+   "last_bar_ts": 1796035500000,
+   "bars_held": 84,
    "be": false,
    "flow_ok": true,
    "flow_veto": null
@@ -75,7 +75,7 @@
    "side": "做空",
    "sgn": -1,
    "entry": 1670.2,
-   "stop": 1692.4102,
+   "stop": 1670.2,
    "tp": 1607.68,
    "risk_px": 22.210199999999986,
    "risk_u": 8.0,
@@ -91,9 +91,9 @@
    ],
    "opened_ts": 1796023878621,
    "signal_ts": 1796019300000,
-   "last_bar_ts": 1796030100000,
-   "bars_held": 11,
-   "be": false,
+   "last_bar_ts": 1796035500000,
+   "bars_held": 17,
+   "be": true,
    "flow_ok": true,
    "flow_veto": null
   }
@@ -1220,7 +1220,8 @@
   "BTC-USDT-SWAP|1795952700000": 1795956932447,
   "ETH-USDT-SWAP|1795959000000": 1795960937633,
   "SOL-USDT-SWAP|1795959000000": 1795960937633,
-  "ETH-USDT-SWAP|1796019300000": 1796023878621
+  "ETH-USDT-SWAP|1796019300000": 1796023878621,
+  "ETH-USDT-SWAP|1796024700000": 1796035782370
  },
  "last_open": {
   "BTC-USDT-SWAP": 1795956932447,
