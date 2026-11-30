@@ -30,8 +30,8 @@
    ],
    "opened_ts": 1795960937633,
    "signal_ts": 1795959000000,
-   "last_bar_ts": 1796023800000,
-   "bars_held": 71,
+   "last_bar_ts": 1796030100000,
+   "bars_held": 78,
    "be": false,
    "flow_ok": true,
    "flow_veto": "价涨 + CVD 净卖（空头回补的假涨）"
@@ -62,8 +62,8 @@
    ],
    "opened_ts": 1795960937633,
    "signal_ts": 1795959000000,
-   "last_bar_ts": 1796023800000,
-   "bars_held": 71,
+   "last_bar_ts": 1796030100000,
+   "bars_held": 78,
    "be": false,
    "flow_ok": true,
    "flow_veto": null
@@ -91,8 +91,8 @@
    ],
    "opened_ts": 1796023878621,
    "signal_ts": 1796019300000,
-   "last_bar_ts": 1796020200000,
-   "bars_held": 0,
+   "last_bar_ts": 1796030100000,
+   "bars_held": 11,
    "be": false,
    "flow_ok": true,
    "flow_veto": null
