@@ -3,38 +3,9 @@
  "date": "2026-11-30",
  "day": {
   "opens": 0,
-  "pnl": 0.0
+  "pnl": -0.56
  },
  "positions": [
-  {
-   "id": "BTC-1795952700000-2",
-   "name": "BTC",
-   "inst": "BTC-USDT-SWAP",
-   "side": "做多",
-   "sgn": 1,
-   "entry": 58978.1,
-   "stop": 58978.1,
-   "tp": 61384.2,
-   "risk_px": 848.3781000000017,
-   "risk_u": 8.0,
-   "lots": 0.88,
-   "ct": 0.01,
-   "tp_src": "1H 结构位",
-   "track": 1,
-   "tier": "👑 A+级",
-   "hits": [
-    "PA",
-    "VOL",
-    "ATR"
-   ],
-   "opened_ts": 1795956932447,
-   "signal_ts": 1795952700000,
-   "last_bar_ts": 1795972500000,
-   "bars_held": 21,
-   "be": true,
-   "flow_ok": true,
-   "flow_veto": "逆向挂单墙：近 0.1% 单档占该侧 38%"
-  },
   {
    "id": "ETH-1795959000000-3",
    "name": "ETH",
@@ -59,8 +30,8 @@
    ],
    "opened_ts": 1795960937633,
    "signal_ts": 1795959000000,
-   "last_bar_ts": 1795972500000,
-   "bars_held": 14,
+   "last_bar_ts": 1796000400000,
+   "bars_held": 45,
    "be": false,
    "flow_ok": true,
    "flow_veto": "价涨 + CVD 净卖（空头回补的假涨）"
@@ -91,8 +62,8 @@
    ],
    "opened_ts": 1795960937633,
    "signal_ts": 1795959000000,
-   "last_bar_ts": 1795972500000,
-   "bars_held": 14,
+   "last_bar_ts": 1796000400000,
+   "bars_held": 45,
    "be": false,
    "flow_ok": true,
    "flow_veto": null
@@ -1086,6 +1057,41 @@
    "u": -8.76,
    "exit_ts": 1795941000000,
    "closed_ts": 1795942174631
+  },
+  {
+   "id": "BTC-1795952700000-2",
+   "name": "BTC",
+   "inst": "BTC-USDT-SWAP",
+   "side": "做多",
+   "sgn": 1,
+   "entry": 58978.1,
+   "stop": 58978.1,
+   "tp": 61384.2,
+   "risk_px": 848.3781000000017,
+   "risk_u": 8.0,
+   "lots": 0.88,
+   "ct": 0.01,
+   "tp_src": "1H 结构位",
+   "track": 1,
+   "tier": "👑 A+级",
+   "hits": [
+    "PA",
+    "VOL",
+    "ATR"
+   ],
+   "opened_ts": 1795956932447,
+   "signal_ts": 1795952700000,
+   "last_bar_ts": 1795993200000,
+   "bars_held": 44,
+   "be": true,
+   "flow_ok": true,
+   "flow_veto": "逆向挂单墙：近 0.1% 单档占该侧 38%",
+   "exit": 58978.1,
+   "why": "保本",
+   "r": -0.0695,
+   "u": -0.56,
+   "exit_ts": 1795994100000,
+   "closed_ts": 1796000888764
   }
  ],
  "seen": {
