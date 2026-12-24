@@ -3,39 +3,9 @@
  "date": "2026-12-24",
  "day": {
   "opens": 1,
-  "pnl": 0.0
+  "pnl": -1.82
  },
- "positions": [
-  {
-   "id": "SOL-1798090200000-1",
-   "name": "SOL",
-   "inst": "SOL-USDT-SWAP",
-   "side": "做多",
-   "sgn": 1,
-   "entry": 59.44,
-   "stop": 59.17857142857143,
-   "tp": 60.47,
-   "risk_px": 0.26142857142857046,
-   "risk_u": 8.0,
-   "lots": 24.93,
-   "ct": 1.0,
-   "tp_src": "1H 结构位",
-   "track": 2,
-   "tier": "🧬 纯辅助-3维共振",
-   "hits": [
-    "PA",
-    "FLOW",
-    "VOL"
-   ],
-   "opened_ts": 1798091138903,
-   "signal_ts": 1798090200000,
-   "last_bar_ts": 1798091100000,
-   "bars_held": 0,
-   "be": false,
-   "flow_ok": true,
-   "flow_veto": null
-  }
- ],
+ "positions": [],
  "history": [
   {
    "id": "BTC-1793768400000-1",
@@ -1168,6 +1138,41 @@
    "u": -3.42,
    "exit_ts": 1796047200000,
    "closed_ts": 1796049936330
+  },
+  {
+   "id": "SOL-1798090200000-1",
+   "name": "SOL",
+   "inst": "SOL-USDT-SWAP",
+   "side": "做多",
+   "sgn": 1,
+   "entry": 59.44,
+   "stop": 59.44,
+   "tp": 60.47,
+   "risk_px": 0.26142857142857046,
+   "risk_u": 8.0,
+   "lots": 24.93,
+   "ct": 1.0,
+   "tp_src": "1H 结构位",
+   "track": 2,
+   "tier": "🧬 纯辅助-3维共振",
+   "hits": [
+    "PA",
+    "FLOW",
+    "VOL"
+   ],
+   "opened_ts": 1798091138903,
+   "signal_ts": 1798090200000,
+   "last_bar_ts": 1798094700000,
+   "bars_held": 4,
+   "be": true,
+   "flow_ok": true,
+   "flow_veto": null,
+   "exit": 59.44,
+   "why": "保本",
+   "r": -0.2274,
+   "u": -1.82,
+   "exit_ts": 1798095600000,
+   "closed_ts": 1798119477512
   }
  ],
  "seen": {
